@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agile-kiran-64c046d21d-srv
+spec:
+  selector:
+    app: agile-kiran-64c046d21d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
